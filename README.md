@@ -94,16 +94,6 @@ A college project developed with AI assistance to analyze email content and iden
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pratharshanm129-ship-it&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratharshanm129-ship-it&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
----
 
 # 🔥 GitHub Streak
 
@@ -115,15 +105,7 @@ A college project developed with AI assistance to analyze email content and iden
 
 ---
 
-# 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=pratharshanm129-ship-it&theme=algolia&no-frame=true&column=4&margin-w=15&margin-h=15"/>
-
-</div>
-
----
 
 # 📈 Contribution Activity
 
@@ -135,15 +117,7 @@ A college project developed with AI assistance to analyze email content and iden
 
 ---
 
-# 🐍 Contribution Snake
 
-```markdown
-<p align="center">
-<img src="https://raw.githubusercontent.com/pratharshanm129-ship-it/pratharshanm129-ship-it/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-```
-
----
 
 # 📅 GitHub Contribution Calendar
 
